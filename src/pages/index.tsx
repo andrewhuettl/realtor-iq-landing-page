@@ -3,6 +3,13 @@ import { useState } from "react";
 import { api } from "~/utils/api";
 
 const BED_BATH_OPTIONS = [1, 2, 3, 4, 5, 6] as const;
+const PRICE_MAX = 1050000; // 1,000,000+ at the top
+const PRICE_STEP = 25000;
+
+function formatPrice(value: number) {
+  if (value >= 1000000) return "$1,000,000+";
+  return "$" + value.toLocaleString();
+}
 
 function SelectField({
   label,
@@ -49,6 +56,7 @@ export default function Home() {
   const [bedsMax, setBedsMax] = useState<number | "">("");
   const [bathsMin, setBathsMin] = useState<number | "">("");
   const [bathsMax, setBathsMax] = useState<number | "">("");
+  const [priceMax, setPriceMax] = useState(500000);
   const [desiredLocation, setDesiredLocation] = useState("");
   const [submitted, setSubmitted] = useState(false);
 
@@ -66,6 +74,7 @@ export default function Home() {
       email,
       phone,
       currentAddress: currentAddress || undefined,
+      priceMax,
       bedsMin,
       bedsMax,
       bathsMin,
@@ -215,6 +224,35 @@ export default function Home() {
                   placeholder="123 Main St, Grand Forks, ND 58201"
                   className="rounded-lg border border-[#AA979C] px-3 py-2.5 text-[#2A2223] placeholder-[#AA979C] focus:border-[#670038] focus:ring-2 focus:ring-[#670038]/20 focus:outline-none"
                 />
+              </div>
+            </div>
+
+            {/* Price Range */}
+            <div>
+              <h2 className="mb-4 font-[family-name:var(--font-marcellus)] text-lg text-[#2A2223]">
+                Price Range
+              </h2>
+              <div className="space-y-3">
+                <div className="flex items-center justify-between text-sm">
+                  <span className="font-medium text-[#72595E]">$0</span>
+                  <span className="font-semibold text-[#2A2223]">{formatPrice(priceMax)}</span>
+                </div>
+                <input
+                  type="range"
+                  min={0}
+                  max={PRICE_MAX}
+                  step={PRICE_STEP}
+                  value={priceMax}
+                  onChange={(e) => setPriceMax(Number(e.target.value))}
+                  className="w-full cursor-pointer accent-[#670038]"
+                />
+                <div className="flex justify-between text-xs text-[#AA979C]">
+                  <span>$0</span>
+                  <span>$250K</span>
+                  <span>$500K</span>
+                  <span>$750K</span>
+                  <span>$1M+</span>
+                </div>
               </div>
             </div>
 

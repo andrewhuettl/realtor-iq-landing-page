@@ -24,6 +24,7 @@ export const leads = createTable(
     bedsMax: d.integer().notNull(),
     bathsMin: d.integer().notNull(),
     bathsMax: d.integer().notNull(),
+    priceMax: d.integer().notNull(),
     desiredLocation: d.text().notNull(),
     createdAt: d
       .timestamp({ withTimezone: true })

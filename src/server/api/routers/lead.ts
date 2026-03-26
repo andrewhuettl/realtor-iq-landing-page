@@ -20,6 +20,7 @@ async function appendToLeadTracker(input: {
   bedsMax: number;
   bathsMin: number;
   bathsMax: number;
+  priceMax: number;
   desiredLocation: string;
 }) {
   const workbook = new ExcelJS.Workbook();
@@ -57,8 +58,8 @@ async function appendToLeadTracker(input: {
     "Website",                // Lead Source
     input.currentAddress ? "Both" : "Buyer", // Type
     "New",                    // Status
-    null,                     // Price Range Low
-    null,                     // Price Range High
+    0,                                                              // Price Range Low
+    input.priceMax >= 1000000 ? "1,000,000+" : input.priceMax,      // Price Range High
     bedsDisplay,              // Bedrooms
     input.desiredLocation,    // Area/Town
     notes,                    // Notes
@@ -84,6 +85,7 @@ export const leadRouter = createTRPCRouter({
         bedsMax: z.number().int().min(1).max(6),
         bathsMin: z.number().int().min(1).max(6),
         bathsMax: z.number().int().min(1).max(6),
+        priceMax: z.number().int().min(0).max(1050000),
         desiredLocation: z.string().min(1, "Please describe your desired location"),
       })
     )
@@ -99,6 +101,7 @@ export const leadRouter = createTRPCRouter({
         bedsMax: input.bedsMax,
         bathsMin: input.bathsMin,
         bathsMax: input.bathsMax,
+        priceMax: input.priceMax,
         desiredLocation: input.desiredLocation,
       });
 

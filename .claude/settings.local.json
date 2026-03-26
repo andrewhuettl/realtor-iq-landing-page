@@ -12,7 +12,31 @@
       "Bash(git config:*)",
       "Bash(git init:*)",
       "Bash(git add:*)",
-      "Bash(git commit:*)"
+      "Bash(git commit:*)",
+      "Bash(brew --version)",
+      "Bash(export PATH=\"/opt/homebrew/bin:$PATH\")",
+      "Bash(gh --version)",
+      "Bash(gh auth:*)",
+      "Bash(gh repo:*)",
+      "Bash(pnpm db:push)",
+      "Bash(pnpm dev:*)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000)",
+      "Bash(brew install:*)",
+      "Bash(python3 -c \"import fitz; print\\(''pymupdf available''\\)\")",
+      "Bash(python3 -c \":*)",
+      "Bash(curl -s http://localhost:3000/api/trpc/lead.create -X POST -H \"Content-Type: application/json\" -d '{\"\"json\"\":{\"\"firstName\"\":\"\"Test\"\",\"\"lastName\"\":\"\"User\"\",\"\"email\"\":\"\"test@example.com\"\",\"\"phone\"\":\"\"555-000-0000\"\",\"\"currentAddress\"\":\"\"456 Oak St, Grand Forks, ND\"\",\"\"bedsMin\"\":3,\"\"bedsMax\"\":5,\"\"bathsMin\"\":2,\"\"bathsMax\"\":3,\"\"desiredLocation\"\":\"\"Within 15 minutes of Grand Forks\"\"}}')",
+      "Bash(python3:*)",
+      "Bash(find . -name \"*.md\" -exec sed -i '' -e 's/\\\\[COMPETITOR_1\\\\]/The Smith Team/g' -e 's/\\\\[COMPETITOR_2\\\\]/Austin Elite Realty/g' -e 's/\\\\[COMPETITOR_3\\\\]/HomeKey Properties/g' -e 's/\\\\[COMPETITOR_4\\\\]/Redfin Austin/g' -e 's/\\\\[NEARBY_CITY\\\\]/San Antonio/g' -e 's/\\\\[LOCAL_UNIVERSITY_OR_EMPLOYER\\\\]/UT Austin/g' {} +)",
+      "Bash(rm -rf /Users/andrewhuettl/TestClient-RealEstate-HQ)",
+      "Bash(cp -r /Users/andrewhuettl/RealEstate-HQ-Template/ /Users/andrewhuettl/TestClient-RealEstate-HQ/)",
+      "Bash(find . -name \"*.md\" -exec sed -i '' -e 's/\\\\[AGENT_NAME\\\\]/Sarah Mitchell/g' -e 's/\\\\[AGENT_EMAIL\\\\]/sarahmitchellrealty@gmail.com/g' -e 's/\\\\[AGENT_PHONE\\\\]/\\(512\\) 555-0147/g' -e \"s/\\\\[AGENT_DESIGNATION\\\\]/REALTOR®/g\" -e 's/\\\\[BROKERAGE_FULL\\\\]/Keller Williams Capital City/g' -e 's/\\\\[BROKERAGE\\\\]/Keller Williams/g' -e 's/\\\\[MARKET_AREA\\\\]/Austin/g' -e 's/\\\\[STATE\\\\]/Texas/g' -e 's/\\\\[STATE_ABBR\\\\]/TX/g' -e 's/\\\\[KEY_COMMUNITIES\\\\]/Austin, Round Rock, Cedar Park, Georgetown, Pflugerville, Leander, Bee Cave, Lakeway/g' -e 's/\\\\[COVERAGE_DESCRIPTION\\\\]/Greater Austin metro including Round Rock, Cedar Park, Georgetown, and surrounding communities/g' -e 's/\\\\[TITLE_COMPANY\\\\]/Independence Title/g' -e 's/\\\\[CRM_SYSTEM\\\\]/Follow Up Boss/g' -e 's/\\\\[BRAND_TONE\\\\]/Warm, enthusiastic, casual/g' -e 's/\\\\[BRAND_STYLE\\\\]/Casual but personal, honest, high energy, never corporate or stiff/g' -e 's/\\\\[SERVICES\\\\]/Residential sales — buyers and sellers/g' -e 's/\\\\[PREFERRED_LENDERS\\\\]/Austin Mortgage Co, First Federal Lending/g' -e 's/\\\\[HASHTAG_SET\\\\]/#AustinTX #AustinRealEstate #AustinHomes #TexasRealEstate/g' -e 's/\\\\[AGENT_HASHTAG\\\\]/#SarahMitchellRealtor/g' -e 's/\\\\[COMPETITOR_1\\\\]/The Smith Team/g' -e 's/\\\\[COMPETITOR_2\\\\]/Austin Elite Realty/g' -e 's/\\\\[COMPETITOR_3\\\\]/HomeKey Properties/g' -e 's/\\\\[COMPETITOR_4\\\\]/Redfin Austin/g' -e 's/\\\\[NEARBY_CITY\\\\]/San Antonio/g' -e 's/\\\\[LOCAL_UNIVERSITY_OR_EMPLOYER\\\\]/UT Austin/g' -e 's/\\\\[DATE\\\\]/March 26, 2026/g' {} +)",
+      "Bash(mkdir -p /Users/andrewhuettl/RealEstate-HQ-Business)",
+      "Bash(mv /Users/andrewhuettl/RealEstate-HQ-Template/Business/PRICING.md /Users/andrewhuettl/RealEstate-HQ-Business/)",
+      "WebSearch"
     ]
-  }
+  },
+  "enabledMcpjsonServers": [
+    "neon"
+  ],
+  "enableAllProjectMcpServers": true
 }
