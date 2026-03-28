@@ -34,6 +34,24 @@ export const leads = createTable(
   (t) => [index("lead_email_idx").on(t.email)]
 );
 
+export const businessLeads = createTable(
+  "business_lead",
+  (d) => ({
+    id: d.integer().primaryKey().generatedByDefaultAsIdentity(),
+    name: d.varchar({ length: 256 }).notNull(),
+    email: d.varchar({ length: 256 }).notNull(),
+    phone: d.varchar({ length: 50 }).notNull(),
+    brokerage: d.varchar({ length: 256 }),
+    marketArea: d.varchar({ length: 256 }),
+    message: d.text(),
+    createdAt: d
+      .timestamp({ withTimezone: true })
+      .$defaultFn(() => new Date())
+      .notNull(),
+  }),
+  (t) => [index("business_lead_email_idx").on(t.email)]
+);
+
 export const posts = createTable(
   "post",
   (d) => ({
