@@ -7,7 +7,7 @@ import { leads } from "~/server/db/schema";
 
 const LEAD_TRACKER_PATH = path.join(
   process.env.HOME ?? "/Users/andrewhuettl",
-  "RealEstate-HQ/Leads/Lead-Tracker.xlsx"
+  "Realtor-IQ/Leads/Lead-Tracker.xlsx"
 );
 
 async function appendToLeadTracker(input: {

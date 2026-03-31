@@ -132,7 +132,7 @@ export default function Home() {
   return (
     <>
       <Head>
-        <title>RealEstate-HQ — Your AI Real Estate Assistant</title>
+        <title>Realtor IQ — Your AI Real Estate Assistant</title>
         <meta
           name="description"
           content="A fully customized AI assistant that handles lead follow-up, marketing, social media, and daily briefings — built by a realtor, for realtors."
@@ -144,7 +144,7 @@ export default function Home() {
       <nav className="fixed top-0 z-50 w-full border-b border-[#AA979C]/30 bg-white/90 backdrop-blur-sm">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
           <span className="font-[family-name:var(--font-marcellus)] text-xl text-[#670038]">
-            RealEstate-HQ
+            Realtor IQ
           </span>
           <div className="flex items-center gap-6">
             <a href="#features" className="hidden text-sm text-[#72595E] hover:text-[#670038] sm:block">
@@ -261,7 +261,7 @@ export default function Home() {
                 See It in Action
               </h2>
               <p className="mt-4 text-lg text-[#72595E]">
-                2 minutes. Watch what a typical day looks like with RealEstate-HQ.
+                2 minutes. Watch what a typical day looks like with Realtor IQ.
               </p>
             </div>
             <div className="flex aspect-video items-center justify-center rounded-2xl bg-[#2A2223] shadow-lg">
@@ -361,7 +361,7 @@ export default function Home() {
                 </div>
               ))}
               <div className="grid grid-cols-3 bg-[#670038]/5 px-6 py-4 text-sm">
-                <span className="font-semibold text-[#670038]">RealEstate-HQ</span>
+                <span className="font-semibold text-[#670038]">Realtor IQ</span>
                 <span className="font-medium text-[#2A2223]">$2,500 + $300/mo</span>
                 <span className="font-medium text-[#2A2223]">
                   Full AI assistant — your voice, your workflow
@@ -604,7 +604,7 @@ export default function Home() {
         <footer className="border-t border-[#AA979C]/30 bg-white/50 px-6 py-10">
           <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 sm:flex-row">
             <span className="font-[family-name:var(--font-marcellus)] text-lg text-[#670038]">
-              RealEstate-HQ
+              Realtor IQ
             </span>
             <p className="text-sm text-[#AA979C]">
               Built by Andrew Huettl — REALTOR, Berkshire Hathaway Family Realty
